@@ -1,0 +1,6 @@
+{
+  "name": "Foglio — Lettore PDF",
+  "description": "Lettore PDF leggero e installabile che si apre automaticamente per leggere allegati da email e messaggi, anche offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
